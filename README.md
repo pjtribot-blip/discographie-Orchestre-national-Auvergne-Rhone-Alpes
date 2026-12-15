@@ -8,10 +8,10 @@ lever l'orchestre et ses disques sans ambiguïté.
 
 ## Contenu
 
-- `discographie-orchestre-auvergne.csv` — 68 références (39 historiques, 29 ère OnA)
+- `discographie-orchestre-auvergne.csv` — 63 enregistrements (35 historiques, 27 ère OnA, 1 chez Decca)
 - `discographie-orchestre-auvergne.json` — mêmes données, structurées
 
-35 références sur 68 portent un identifiant MusicBrainz (MBID) vérifié,
+30 enregistrements sur 63 portent un identifiant MusicBrainz (MBID) vérifié,
 posé par code-barres pour l'ère OnA et par appariement vérifié pour la
 couche historique.
 
@@ -64,3 +64,8 @@ libre avec attribution.
 
 Jeu constitué et aligné en décembre 2026. La date du premier commit de ce
 dépôt fait foi de la date d'établissement du jeu.
+
+Mis à jour le 15 décembre 2026 : corrections de datation (C.P.E. Bach
+flûte 2006, Lyrinx 2001, Badings 2008, AP139 2017), programmes complétés
+pour l'ère OnA, déduplication des rééditions Aparté. Le dépôt porte aussi
+la discographie en PDF (`Discographie Orchestre national Auvergne-Rhone-Alpes.pdf`).
