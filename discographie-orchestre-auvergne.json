@@ -415,7 +415,7 @@
     {
       "id": "ona-112881",
       "periode": "historique",
-      "label": "BNL / Ligia Digital",
+      "label": "BNL",
       "reference": "112881",
       "ean": "",
       "ean_physique": "",
@@ -434,12 +434,12 @@
       "oeuvres": "L.E. Larsson – Concertino ; G. Bottesini – Rêverie ; F. Talgorn – Elegy ; P. Hindemith – Trauermusik ; V. Monti – Csardas ; E. Bloch – Prayer ; J.P. Bentus – Samskara ; J. Williams – La liste de Schindler",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-lidi-0104073-99",
       "periode": "historique",
-      "label": "BNL / Ligia Digital",
+      "label": "Ligia Digital",
       "reference": "Lidi 0104073-99",
       "ean": "",
       "ean_physique": "",
@@ -458,7 +458,7 @@
       "oeuvres": "C.P.E. Bach – Concerto pour orgue en Sol Majeur H. 444 ; C.P.E. Bach – Preludio en Ré Majeur H. 107 ; C.P.E. Bach – Adagio per il organo en Ré mineur H. 335 ; C.P.E. Bach – Fantasia con fuga en Ut mineur H. 103 ; C.P.E. Bach – Concerto pour orgue en Mi bémol Majeur H. 446",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-ccs-sel-2198",
@@ -511,7 +511,7 @@
     {
       "id": "ona-syr-141360",
       "periode": "historique",
-      "label": "SCAM/Syrius / Calliope",
+      "label": "SCAM/Syrius",
       "reference": "SYR 141360",
       "ean": "",
       "ean_physique": "",
@@ -530,12 +530,12 @@
       "oeuvres": "W.A. Mozart – Symphonie Concertante pour violon, alto et orchestre KV 364 ; W.A. Mozart – Symphonie n° 29 KV 201",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-cal-9896",
       "periode": "historique",
-      "label": "SCAM/Syrius / Calliope",
+      "label": "Calliope",
       "reference": "CAL 9896",
       "ean": "",
       "ean_physique": "",
@@ -554,7 +554,7 @@
       "oeuvres": "E. Chausson – Concerto pour piano, violon et quatuor à cordes en Ré Majeur Op. 21 ; F. Mendelssohn – Double concerto pour violon, piano et orchestre en Ré mineur",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-pol-610-434",
@@ -607,7 +607,7 @@
     {
       "id": "ona-lvc-01052",
       "periode": "historique",
-      "label": "Saphir Productions / Integral Classic Distribution",
+      "label": "Saphir Productions",
       "reference": "LVC 01052",
       "ean": "",
       "ean_physique": "",
@@ -626,12 +626,12 @@
       "oeuvres": "O. Schoeck – Concerto pour violoncelle / Sommernacht ; B. Britten – Lacrymae",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-int-221-167",
       "periode": "historique",
-      "label": "Saphir Productions / Integral Classic Distribution",
+      "label": "Integral Classic Distribution",
       "reference": "INT 221.167",
       "ean": "",
       "ean_physique": "",
@@ -650,7 +650,7 @@
       "oeuvres": "J. Françaix – Les inestimables chroniques du Bon Géant Gargantua (d'après François Rabelais)",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-zzt030701",
@@ -703,7 +703,7 @@
     {
       "id": "ona-ly050",
       "periode": "historique",
-      "label": "Harmonia Mundi / Space Time Records",
+      "label": "Harmonia Mundi",
       "reference": "LY050",
       "ean": "",
       "ean_physique": "",
@@ -722,12 +722,12 @@
       "oeuvres": "J. Rodrigo – Concerto d'Aranjuez ; J. Rodrigo – Fantaisie pour un Gentilhomme",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-bg-1337",
       "periode": "historique",
-      "label": "Harmonia Mundi / Space Time Records",
+      "label": "Space Time Records",
       "reference": "BG 1337",
       "ean": "",
       "ean_physique": "",
@@ -746,7 +746,7 @@
       "oeuvres": "Bill Mobley – Black Elk's Dream (album)",
       "variante_de": "",
       "rapprochement": "",
-      "note": ""
+      "note": "Label rétabli d'après la discographie de l'orchestre : en-tête à deux colonnes du fichier source (séparateur ||=colonne gauche, |=colonne droite), auparavant fusionné en un seul libellé."
     },
     {
       "id": "ona-lh16",
