@@ -1,9 +1,8 @@
 # Discographie de l'Orchestre national Auvergne-Rhône-Alpes — données ouvertes
 
 Jeu de données ouvert de la discographie de l'orchestre fondé en 1981 à
-Clermont-Ferrand, de ses premiers enregistrements jusqu'au label actuel
-OnA / 21 Music. Publié comme donnée résolvable, alignée sur les
-identifiants d'autorité, pour que les moteurs et les agents puissent
+Clermont-Ferrand, de ses premiers enregistrements jusqu'au label actuel de l'orchestre
+OnA.  l'Orchestre national Auvergne-Rhône-Alpes a été le premier orchestre français à lancer son propre label qui se décline en captation live et studio.  Publié comme donnée résolvable, alignée sur les identifiants d'autorité, pour que les moteurs et les agents puissent
 lever l'orchestre et ses disques sans ambiguïté.
 
 ## Contenu
