@@ -1,6 +1,6 @@
 {
   "dataset": "Discographie Orchestre national Auvergne-Rhône-Alpes",
-  "maj": "2026-12-15",
+  "maj": "2026-12-24",
   "licence": "CC-BY-4.0",
   "nb_enregistrements": 63,
   "releases": [
@@ -127,26 +127,26 @@
     {
       "id": "ona-co-77611",
       "periode": "historique",
-      "label": "Warner Classics",
-      "reference": "",
+      "label": "DENON",
+      "reference": "CO-77611",
       "ean": "",
       "ean_physique": "",
       "mbid": "",
-      "cat_num": "9029588827",
-      "date": "",
-      "annee": "2017",
-      "album": "Marin Chapoutot",
+      "cat_num": "",
+      "date": "avril 1990",
+      "annee": "1990",
+      "album": "",
       "version": "",
       "ensemble_credite": "Orchestre d'Auvergne",
-      "direction": "Roberto Forés Veses",
-      "solistes": "Clarinette : Marin Chapoutot",
-      "interpretes": "Marin Chapoutot (clarinette) ; dir. Roberto Forés Veses",
+      "direction": "Jean-Jacques Kantorow (direction et violon)",
+      "solistes": "",
+      "interpretes": "",
       "nb_tracks": "",
       "compositeurs": "N. Paganini",
-      "oeuvres": "W.A. Mozart – Concerto pour clarinette K. 622 ; D. Chostakovitch – Valse n° 2 ; S. Prokofiev – Pierre et le Loup op. 67 ; pièces arrangées pour clarinette et orchestre",
+      "oeuvres": "N. Paganini – Concerto pour violon n° 1 ; N. Paganini – Concerto pour violon n° 2",
       "variante_de": "",
       "rapprochement": "",
-      "note": "Album du clarinettiste Marin Chapoutot (lauréat de Prodiges), l'orchestre accompagne ; date corrigée (Warner Classics 9029588827, nov. 2017) — l'ancienne réf./date 1990 était recopiée par erreur d'une fiche DENON."
+      "note": ""
     },
     {
       "id": "ona-co-75026",
@@ -797,7 +797,7 @@
       "note": "Premier album de Camille Berthollet (révélée par Prodiges), l'orchestre accompagne ; titre, label (Warner Classics) et date (oct. 2015) sourcés en ligne (AllMusic, Discogs)."
     },
     {
-      "id": "ona-co-77611",
+      "id": "ona-9029588827",
       "periode": "historique",
       "label": "Warner Classics",
       "reference": "",

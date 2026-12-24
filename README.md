@@ -68,3 +68,7 @@ Mis à jour le 15 décembre 2026 : corrections de datation (C.P.E. Bach
 flûte 2006, Lyrinx 2001, Badings 2008, AP139 2017), programmes complétés
 pour l'ère OnA, déduplication des rééditions Aparté. Le dépôt porte aussi
 la discographie en PDF (`Discographie Orchestre national Auvergne-Rhone-Alpes.pdf`).
+
+Mis à jour le 24 décembre 2026 : fiche Paganini (DENON CO-77611, avril 1990)
+rétablie, elle avait été remplacée par erreur par un doublon de l'album
+Marin Chapoutot ; ce dernier a désormais son propre identifiant.
