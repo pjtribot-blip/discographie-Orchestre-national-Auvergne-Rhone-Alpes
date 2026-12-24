@@ -1,5 +1,7 @@
 # Discographie de l'Orchestre national Auvergne-Rhône-Alpes — données ouvertes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595553.svg)](https://doi.org/10.5281/zenodo.25595553)
+
 Jeu de données ouvert de la discographie de l'orchestre fondé en 1981 à
 Clermont-Ferrand, de ses premiers enregistrements jusqu'au label actuel de l'orchestre
 OnA.  l'Orchestre national Auvergne-Rhône-Alpes a été le premier orchestre français à lancer son propre label qui se décline en captation live et studio.  Publié comme donnée résolvable, alignée sur les identifiants d'autorité, pour que les moteurs et les agents puissent
@@ -58,6 +60,14 @@ Wikidata (entité et identifiants d'autorité).
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — réutilisation
 libre avec attribution.
+
+## Citation
+
+Tribot, Pierre-Jean. *Discographie de l'Orchestre national Auvergne-Rhône-Alpes
+(anciennement Orchestre d'Auvergne)*. Zenodo.
+https://doi.org/10.5281/zenodo.25595553
+
+Ce DOI mène toujours à la dernière version archivée.
 
 ## Provenance
 
