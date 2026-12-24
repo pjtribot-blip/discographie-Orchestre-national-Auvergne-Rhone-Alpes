@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "Discographie de l'Orchestre national Auvergne-Rhône-Alpes (anciennement Orchestre d'Auvergne)",
+  "description": "<p>Discographie de l'<strong>Orchestre national Auvergne-Rhône-Alpes</strong>, fondé en 1981 à Clermont-Ferrand sous le nom d'Orchestre d'Auvergne, puis Orchestre national d'Auvergne (2019) : des premiers disques de 1987 jusqu'aux parutions de son propre label, OnA. Pour chaque enregistrement : label, référence, date, œuvres, compositeurs, direction, solistes, nom de l'orchestre en vigueur à la parution et, lorsqu'ils sont connus, code-barres et identifiant MusicBrainz.</p><p>Les mêmes données sont fournies en CSV et en JSON, avec une version PDF à lire ou à imprimer.</p><p><em>English:</em> discography of the Orchestre national Auvergne-Rhône-Alpes (France), founded in 1981 as the Orchestre d'Auvergne, from its first recordings in 1987 to the releases on its own label, OnA. CSV, JSON and PDF. Data in French.</p>",
+  "creators": [
+    {
+      "name": "Tribot, Pierre-Jean",
+      "orcid": "0009-0002-0112-4155"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": [
+    "discographie",
+    "discography",
+    "musique classique",
+    "classical music",
+    "chamber orchestra",
+    "Orchestre d'Auvergne",
+    "Orchestre national d'Auvergne",
+    "Orchestre national Auvergne-Rhône-Alpes",
+    "OnA",
+    "MusicBrainz",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pjtribot-blip/discographie-Orchestre-national-Auvergne-Rhone-Alpes",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.wikidata.org/wiki/Q3355262",
+      "relation": "references"
+    }
+  ]
+}

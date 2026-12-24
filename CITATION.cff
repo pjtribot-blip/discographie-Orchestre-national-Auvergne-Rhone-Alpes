@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ces données, merci de les citer ainsi. / If you use these data, please cite them as below."
+type: dataset
+title: "Discographie de l'Orchestre national Auvergne-Rhône-Alpes (anciennement Orchestre d'Auvergne)"
+authors:
+  - family-names: Tribot
+    given-names: Pierre-Jean
+    orcid: "https://orcid.org/0009-0002-0112-4155"
+license: CC-BY-4.0
+repository-code: "https://github.com/pjtribot-blip/discographie-Orchestre-national-Auvergne-Rhone-Alpes"
+keywords:
+  - discographie
+  - discography
+  - musique classique
+  - classical music
+  - chamber orchestra
+  - Orchestre d'Auvergne
+  - Orchestre national d'Auvergne
+  - Orchestre national Auvergne-Rhône-Alpes
+  - OnA
